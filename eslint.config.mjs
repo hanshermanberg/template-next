@@ -13,8 +13,10 @@ const eslintConfig = [
 	...compat.extends("next/core-web-vitals", "next/typescript"),
 	{
 		rules: {
-			quotes: ["error", "double"],
-			indent: ["error", "tab"],
+			"quotes": ["error", "double"],
+			"indent": ["error", "tab"],
+			"func-style": ["error", "declaration", { allowArrowFunctions: false }],
+			"brace-style": ["error", "allman", { allowSingleLine: true }],
 		}
 	}
 ];
